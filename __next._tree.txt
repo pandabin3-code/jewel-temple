@@ -1,4 +1,5 @@
-:HL["/jewel-temple/_next/static/chunks/3j8oxw9fhruah.css","style"]
+:HL["/jewel-temple/_next/static/chunks/3wpxj76qu1p4t.css","style"]
 :HC["/",""]
+:HL["/jewel-temple/_next/static/chunks/26gyybhl6lpgk.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"oL0CAEgVm_9ggb_lEtxyg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ly8FpdPESRqz7D3YUHfoA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
